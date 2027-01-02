@@ -55,7 +55,7 @@ func BenchmarkReaderCheckpointRollback(b *testing.B) {
 // BenchmarkReaderSlice benchmarks the Slice operation on the reader.
 func BenchmarkReaderSlice(b *testing.B) {
 	input := strings.Repeat("hello world\n", 1000)
-	st := NewState(NewReader(strings.NewReader(input), -1))
+	st := NewState(NewReader(strings.NewReader(input), 4096))
 	// Read some input first
 	for i := 0; i < 100; i++ {
 		_, _ = st.Input.Read()
