@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798657950482,
+  "lastUpdate": 1798917238069,
   "repoUrl": "https://github.com/rm-hull/jasengo",
   "entries": {
     "jasengo benchmark": [
@@ -11280,6 +11280,1278 @@ window.BENCHMARK_DATA = {
             "value": 54,
             "unit": "allocs/op",
             "extra": "331886 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "rm_hull@yahoo.co.uk",
+            "name": "Richard Hull",
+            "username": "rm-hull"
+          },
+          "committer": {
+            "email": "rm_hull@yahoo.co.uk",
+            "name": "Richard Hull",
+            "username": "rm-hull"
+          },
+          "distinct": true,
+          "id": "55df843add4e45c4852a385eae641d11ee1c4c41",
+          "message": "test(bench): add whitespace scaling expression benchmarks\n\nAdd benchmarks to evaluate expression parsing performance with and\nwithout whitespace at various term scales (16, 50, and 200 terms).",
+          "timestamp": "2027-01-02T19:11:17Z",
+          "tree_id": "b9d2f15b42290df535e45965d6af2e23128dc6ae",
+          "url": "https://github.com/rm-hull/jasengo/commit/55df843add4e45c4852a385eae641d11ee1c4c41"
+        },
+        "date": 1798917237739,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkReaderRead (github.com/rm-hull/jasengo/parser)",
+            "value": 115027,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "10230 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderRead (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 115027,
+            "unit": "ns/op",
+            "extra": "10230 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderRead (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "10230 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderRead (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "10230 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderReadWithLimit (github.com/rm-hull/jasengo/parser)",
+            "value": 162935,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "7473 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderReadWithLimit (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 162935,
+            "unit": "ns/op",
+            "extra": "7473 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderReadWithLimit (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "7473 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderReadWithLimit (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "7473 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderCheckpointRollback (github.com/rm-hull/jasengo/parser)",
+            "value": 151.9,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "7617236 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderCheckpointRollback (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 151.9,
+            "unit": "ns/op",
+            "extra": "7617236 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderCheckpointRollback (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "7617236 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderCheckpointRollback (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "7617236 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderSlice (github.com/rm-hull/jasengo/parser)",
+            "value": 467.6,
+            "unit": "ns/op\t     112 B/op\t       1 allocs/op",
+            "extra": "2506465 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderSlice (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 467.6,
+            "unit": "ns/op",
+            "extra": "2506465 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderSlice (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 112,
+            "unit": "B/op",
+            "extra": "2506465 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderSlice (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "2506465 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderRemaining (github.com/rm-hull/jasengo/parser)",
+            "value": 60399,
+            "unit": "ns/op\t   12288 B/op\t       1 allocs/op",
+            "extra": "19657 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderRemaining (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 60399,
+            "unit": "ns/op",
+            "extra": "19657 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderRemaining (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 12288,
+            "unit": "B/op",
+            "extra": "19657 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkReaderRemaining (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "19657 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStringP (github.com/rm-hull/jasengo/parser)",
+            "value": 8063,
+            "unit": "ns/op\t   11624 B/op\t       8 allocs/op",
+            "extra": "145725 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStringP (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8063,
+            "unit": "ns/op",
+            "extra": "145725 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStringP (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11624,
+            "unit": "B/op",
+            "extra": "145725 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkStringP (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "145725 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChar (github.com/rm-hull/jasengo/parser)",
+            "value": 8515,
+            "unit": "ns/op\t   11640 B/op\t       9 allocs/op",
+            "extra": "138154 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChar (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8515,
+            "unit": "ns/op",
+            "extra": "138154 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChar (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11640,
+            "unit": "B/op",
+            "extra": "138154 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChar (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "138154 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDigit (github.com/rm-hull/jasengo/parser)",
+            "value": 7465,
+            "unit": "ns/op\t   11624 B/op\t       8 allocs/op",
+            "extra": "164808 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDigit (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 7465,
+            "unit": "ns/op",
+            "extra": "164808 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDigit (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11624,
+            "unit": "B/op",
+            "extra": "164808 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkDigit (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "164808 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSatisfy (github.com/rm-hull/jasengo/parser)",
+            "value": 8467,
+            "unit": "ns/op\t   11624 B/op\t       8 allocs/op",
+            "extra": "137564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSatisfy (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8467,
+            "unit": "ns/op",
+            "extra": "137564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSatisfy (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11624,
+            "unit": "B/op",
+            "extra": "137564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSatisfy (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "137564 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOneOf (github.com/rm-hull/jasengo/parser)",
+            "value": 8431,
+            "unit": "ns/op\t   11624 B/op\t       8 allocs/op",
+            "extra": "142462 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOneOf (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8431,
+            "unit": "ns/op",
+            "extra": "142462 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOneOf (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11624,
+            "unit": "B/op",
+            "extra": "142462 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOneOf (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 8,
+            "unit": "allocs/op",
+            "extra": "142462 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkWhitespace (github.com/rm-hull/jasengo/parser)",
+            "value": 14187,
+            "unit": "ns/op\t   19912 B/op\t      14 allocs/op",
+            "extra": "85986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkWhitespace (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 14187,
+            "unit": "ns/op",
+            "extra": "85986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkWhitespace (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 19912,
+            "unit": "B/op",
+            "extra": "85986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkWhitespace (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 14,
+            "unit": "allocs/op",
+            "extra": "85986 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMany (github.com/rm-hull/jasengo/parser)",
+            "value": 8693,
+            "unit": "ns/op\t   11664 B/op\t      11 allocs/op",
+            "extra": "139878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMany (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8693,
+            "unit": "ns/op",
+            "extra": "139878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMany (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11664,
+            "unit": "B/op",
+            "extra": "139878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMany (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "139878 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMany1 (github.com/rm-hull/jasengo/parser)",
+            "value": 30260,
+            "unit": "ns/op\t   24584 B/op\t      21 allocs/op",
+            "extra": "39546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMany1 (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 30260,
+            "unit": "ns/op",
+            "extra": "39546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMany1 (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 24584,
+            "unit": "B/op",
+            "extra": "39546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMany1 (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 21,
+            "unit": "allocs/op",
+            "extra": "39546 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChoice (github.com/rm-hull/jasengo/parser)",
+            "value": 8890,
+            "unit": "ns/op\t   11768 B/op\t      13 allocs/op",
+            "extra": "134588 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChoice (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8890,
+            "unit": "ns/op",
+            "extra": "134588 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChoice (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11768,
+            "unit": "B/op",
+            "extra": "134588 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChoice (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "134588 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMap (github.com/rm-hull/jasengo/parser)",
+            "value": 8470,
+            "unit": "ns/op\t   11640 B/op\t       9 allocs/op",
+            "extra": "138561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMap (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8470,
+            "unit": "ns/op",
+            "extra": "138561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMap (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11640,
+            "unit": "B/op",
+            "extra": "138561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkMap (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "138561 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkBind (github.com/rm-hull/jasengo/parser)",
+            "value": 8674,
+            "unit": "ns/op\t   11704 B/op\t      13 allocs/op",
+            "extra": "137127 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkBind (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8674,
+            "unit": "ns/op",
+            "extra": "137127 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkBind (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11704,
+            "unit": "B/op",
+            "extra": "137127 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkBind (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "137127 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSequence (github.com/rm-hull/jasengo/parser)",
+            "value": 8682,
+            "unit": "ns/op\t   11640 B/op\t       9 allocs/op",
+            "extra": "135668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSequence (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8682,
+            "unit": "ns/op",
+            "extra": "135668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSequence (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11640,
+            "unit": "B/op",
+            "extra": "135668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSequence (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "135668 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRegexP (github.com/rm-hull/jasengo/parser)",
+            "value": 13859,
+            "unit": "ns/op\t   13033 B/op\t      11 allocs/op",
+            "extra": "85695 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRegexP (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 13859,
+            "unit": "ns/op",
+            "extra": "85695 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRegexP (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 13033,
+            "unit": "B/op",
+            "extra": "85695 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRegexP (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "85695 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRegexPComplex (github.com/rm-hull/jasengo/parser)",
+            "value": 14876,
+            "unit": "ns/op\t   13159 B/op\t      11 allocs/op",
+            "extra": "81380 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRegexPComplex (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 14876,
+            "unit": "ns/op",
+            "extra": "81380 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRegexPComplex (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 13159,
+            "unit": "B/op",
+            "extra": "81380 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRegexPComplex (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "81380 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSymbol (github.com/rm-hull/jasengo/parser)",
+            "value": 8942,
+            "unit": "ns/op\t   11736 B/op\t      13 allocs/op",
+            "extra": "137053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSymbol (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8942,
+            "unit": "ns/op",
+            "extra": "137053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSymbol (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11736,
+            "unit": "B/op",
+            "extra": "137053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSymbol (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "137053 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkToken (github.com/rm-hull/jasengo/parser)",
+            "value": 8762,
+            "unit": "ns/op\t   11720 B/op\t      12 allocs/op",
+            "extra": "130830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkToken (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8762,
+            "unit": "ns/op",
+            "extra": "130830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkToken (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11720,
+            "unit": "B/op",
+            "extra": "130830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkToken (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 12,
+            "unit": "allocs/op",
+            "extra": "130830 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOptional (github.com/rm-hull/jasengo/parser)",
+            "value": 8496,
+            "unit": "ns/op\t   11640 B/op\t       9 allocs/op",
+            "extra": "139792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOptional (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8496,
+            "unit": "ns/op",
+            "extra": "139792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOptional (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11640,
+            "unit": "B/op",
+            "extra": "139792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkOptional (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "139792 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSepBy (github.com/rm-hull/jasengo/parser)",
+            "value": 15013,
+            "unit": "ns/op\t   19968 B/op\t      15 allocs/op",
+            "extra": "79366 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSepBy (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 15013,
+            "unit": "ns/op",
+            "extra": "79366 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSepBy (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 19968,
+            "unit": "B/op",
+            "extra": "79366 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSepBy (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 15,
+            "unit": "allocs/op",
+            "extra": "79366 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChainL (github.com/rm-hull/jasengo/parser)",
+            "value": 31161,
+            "unit": "ns/op\t   17801 B/op\t      50 allocs/op",
+            "extra": "38299 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChainL (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 31161,
+            "unit": "ns/op",
+            "extra": "38299 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChainL (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 17801,
+            "unit": "B/op",
+            "extra": "38299 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkChainL (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 50,
+            "unit": "allocs/op",
+            "extra": "38299 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAttempt (github.com/rm-hull/jasengo/parser)",
+            "value": 8645,
+            "unit": "ns/op\t   11736 B/op\t      11 allocs/op",
+            "extra": "137944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAttempt (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8645,
+            "unit": "ns/op",
+            "extra": "137944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAttempt (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11736,
+            "unit": "B/op",
+            "extra": "137944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAttempt (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 11,
+            "unit": "allocs/op",
+            "extra": "137944 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNot (github.com/rm-hull/jasengo/parser)",
+            "value": 8624,
+            "unit": "ns/op\t   11656 B/op\t      10 allocs/op",
+            "extra": "138036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNot (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8624,
+            "unit": "ns/op",
+            "extra": "138036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNot (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11656,
+            "unit": "B/op",
+            "extra": "138036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkNot (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 10,
+            "unit": "allocs/op",
+            "extra": "138036 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFollowedBy (github.com/rm-hull/jasengo/parser)",
+            "value": 8781,
+            "unit": "ns/op\t   11640 B/op\t       9 allocs/op",
+            "extra": "139423 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFollowedBy (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 8781,
+            "unit": "ns/op",
+            "extra": "139423 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFollowedBy (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 11640,
+            "unit": "B/op",
+            "extra": "139423 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFollowedBy (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "139423 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLocationTracking (github.com/rm-hull/jasengo/parser)",
+            "value": 2816,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "462052 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLocationTracking (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 2816,
+            "unit": "ns/op",
+            "extra": "462052 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLocationTracking (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "462052 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkLocationTracking (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "462052 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkErrorCreation (github.com/rm-hull/jasengo/parser)",
+            "value": 32.65,
+            "unit": "ns/op\t      80 B/op\t       1 allocs/op",
+            "extra": "37900646 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkErrorCreation (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 32.65,
+            "unit": "ns/op",
+            "extra": "37900646 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkErrorCreation (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 80,
+            "unit": "B/op",
+            "extra": "37900646 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkErrorCreation (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "37900646 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkPickBestError (github.com/rm-hull/jasengo/parser)",
+            "value": 1.712,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "749485449 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkPickBestError (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 1.712,
+            "unit": "ns/op",
+            "extra": "749485449 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkPickBestError (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "749485449 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkPickBestError (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "749485449 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAllocateResult (github.com/rm-hull/jasengo/parser)",
+            "value": 1.017,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAllocateResult (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 1.017,
+            "unit": "ns/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAllocateResult (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAllocateResult (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAllocateState (github.com/rm-hull/jasengo/parser)",
+            "value": 0.8145,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAllocateState (github.com/rm-hull/jasengo/parser) - ns/op",
+            "value": 0.8145,
+            "unit": "ns/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAllocateState (github.com/rm-hull/jasengo/parser) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkAllocateState (github.com/rm-hull/jasengo/parser) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "1000000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferWrite (github.com/rm-hull/jasengo/internal/buffer)",
+            "value": 7.442,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "161203414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferWrite (github.com/rm-hull/jasengo/internal/buffer) - ns/op",
+            "value": 7.442,
+            "unit": "ns/op",
+            "extra": "161203414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferWrite (github.com/rm-hull/jasengo/internal/buffer) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "161203414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferWrite (github.com/rm-hull/jasengo/internal/buffer) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "161203414 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferRead (github.com/rm-hull/jasengo/internal/buffer)",
+            "value": 3.381,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "354869098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferRead (github.com/rm-hull/jasengo/internal/buffer) - ns/op",
+            "value": 3.381,
+            "unit": "ns/op",
+            "extra": "354869098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferRead (github.com/rm-hull/jasengo/internal/buffer) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "354869098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferRead (github.com/rm-hull/jasengo/internal/buffer) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "354869098 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferSlice (github.com/rm-hull/jasengo/internal/buffer)",
+            "value": 112.8,
+            "unit": "ns/op\t     416 B/op\t       1 allocs/op",
+            "extra": "10353264 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferSlice (github.com/rm-hull/jasengo/internal/buffer) - ns/op",
+            "value": 112.8,
+            "unit": "ns/op",
+            "extra": "10353264 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferSlice (github.com/rm-hull/jasengo/internal/buffer) - B/op",
+            "value": 416,
+            "unit": "B/op",
+            "extra": "10353264 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferSlice (github.com/rm-hull/jasengo/internal/buffer) - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "10353264 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferSliceWrapAround (github.com/rm-hull/jasengo/internal/buffer)",
+            "value": 116,
+            "unit": "ns/op\t     416 B/op\t       1 allocs/op",
+            "extra": "10168981 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferSliceWrapAround (github.com/rm-hull/jasengo/internal/buffer) - ns/op",
+            "value": 116,
+            "unit": "ns/op",
+            "extra": "10168981 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferSliceWrapAround (github.com/rm-hull/jasengo/internal/buffer) - B/op",
+            "value": 416,
+            "unit": "B/op",
+            "extra": "10168981 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferSliceWrapAround (github.com/rm-hull/jasengo/internal/buffer) - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "10168981 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferWrite (github.com/rm-hull/jasengo/internal/buffer)",
+            "value": 11.47,
+            "unit": "ns/op\t      23 B/op\t       0 allocs/op",
+            "extra": "100000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferWrite (github.com/rm-hull/jasengo/internal/buffer) - ns/op",
+            "value": 11.47,
+            "unit": "ns/op",
+            "extra": "100000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferWrite (github.com/rm-hull/jasengo/internal/buffer) - B/op",
+            "value": 23,
+            "unit": "B/op",
+            "extra": "100000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferWrite (github.com/rm-hull/jasengo/internal/buffer) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "100000000 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferRead (github.com/rm-hull/jasengo/internal/buffer)",
+            "value": 1.827,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "651427692 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferRead (github.com/rm-hull/jasengo/internal/buffer) - ns/op",
+            "value": 1.827,
+            "unit": "ns/op",
+            "extra": "651427692 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferRead (github.com/rm-hull/jasengo/internal/buffer) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "651427692 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferRead (github.com/rm-hull/jasengo/internal/buffer) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "651427692 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferSlice (github.com/rm-hull/jasengo/internal/buffer)",
+            "value": 119.7,
+            "unit": "ns/op\t     416 B/op\t       1 allocs/op",
+            "extra": "8443488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferSlice (github.com/rm-hull/jasengo/internal/buffer) - ns/op",
+            "value": 119.7,
+            "unit": "ns/op",
+            "extra": "8443488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferSlice (github.com/rm-hull/jasengo/internal/buffer) - B/op",
+            "value": 416,
+            "unit": "B/op",
+            "extra": "8443488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkUnboundedBufferSlice (github.com/rm-hull/jasengo/internal/buffer) - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "8443488 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferFullCycle (github.com/rm-hull/jasengo/internal/buffer)",
+            "value": 34493,
+            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
+            "extra": "34809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferFullCycle (github.com/rm-hull/jasengo/internal/buffer) - ns/op",
+            "value": 34493,
+            "unit": "ns/op",
+            "extra": "34809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferFullCycle (github.com/rm-hull/jasengo/internal/buffer) - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "34809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkRingBufferFullCycle (github.com/rm-hull/jasengo/internal/buffer) - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "34809 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSyslogParse (github.com/rm-hull/jasengo/parser_test)",
+            "value": 49674,
+            "unit": "ns/op\t   18413 B/op\t     619 allocs/op",
+            "extra": "23965 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSyslogParse (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 49674,
+            "unit": "ns/op",
+            "extra": "23965 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSyslogParse (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 18413,
+            "unit": "B/op",
+            "extra": "23965 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSyslogParse (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 619,
+            "unit": "allocs/op",
+            "extra": "23965 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSyslogMultipleLines (github.com/rm-hull/jasengo/parser_test)",
+            "value": 139001,
+            "unit": "ns/op\t   45913 B/op\t    1674 allocs/op",
+            "extra": "8048 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSyslogMultipleLines (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 139001,
+            "unit": "ns/op",
+            "extra": "8048 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSyslogMultipleLines (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 45913,
+            "unit": "B/op",
+            "extra": "8048 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkSyslogMultipleLines (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 1674,
+            "unit": "allocs/op",
+            "extra": "8048 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExpr (github.com/rm-hull/jasengo/parser_test)",
+            "value": 5504,
+            "unit": "ns/op\t    4408 B/op\t      85 allocs/op",
+            "extra": "217347 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExpr (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 5504,
+            "unit": "ns/op",
+            "extra": "217347 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExpr (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 4408,
+            "unit": "B/op",
+            "extra": "217347 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExpr (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 85,
+            "unit": "allocs/op",
+            "extra": "217347 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprComplex (github.com/rm-hull/jasengo/parser_test)",
+            "value": 8477,
+            "unit": "ns/op\t    5336 B/op\t     131 allocs/op",
+            "extra": "145434 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprComplex (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 8477,
+            "unit": "ns/op",
+            "extra": "145434 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprComplex (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 5336,
+            "unit": "B/op",
+            "extra": "145434 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprComplex (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 131,
+            "unit": "allocs/op",
+            "extra": "145434 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/16 (github.com/rm-hull/jasengo/parser_test)",
+            "value": 15894,
+            "unit": "ns/op\t    7464 B/op\t     265 allocs/op",
+            "extra": "74852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/16 (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 15894,
+            "unit": "ns/op",
+            "extra": "74852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/16 (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 7464,
+            "unit": "B/op",
+            "extra": "74852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/16 (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 265,
+            "unit": "allocs/op",
+            "extra": "74852 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/16 (github.com/rm-hull/jasengo/parser_test)",
+            "value": 14156,
+            "unit": "ns/op\t    7224 B/op\t     235 allocs/op",
+            "extra": "84637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/16 (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 14156,
+            "unit": "ns/op",
+            "extra": "84637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/16 (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 7224,
+            "unit": "B/op",
+            "extra": "84637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/16 (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 235,
+            "unit": "allocs/op",
+            "extra": "84637 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/50 (github.com/rm-hull/jasengo/parser_test)",
+            "value": 46546,
+            "unit": "ns/op\t   17256 B/op\t     809 allocs/op",
+            "extra": "25791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/50 (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 46546,
+            "unit": "ns/op",
+            "extra": "25791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/50 (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 17256,
+            "unit": "B/op",
+            "extra": "25791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/50 (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 809,
+            "unit": "allocs/op",
+            "extra": "25791 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/50 (github.com/rm-hull/jasengo/parser_test)",
+            "value": 41232,
+            "unit": "ns/op\t   16472 B/op\t     711 allocs/op",
+            "extra": "29070 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/50 (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 41232,
+            "unit": "ns/op",
+            "extra": "29070 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/50 (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 16472,
+            "unit": "B/op",
+            "extra": "29070 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/50 (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 711,
+            "unit": "allocs/op",
+            "extra": "29070 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/200 (github.com/rm-hull/jasengo/parser_test)",
+            "value": 184379,
+            "unit": "ns/op\t   63912 B/op\t    3210 allocs/op",
+            "extra": "6625 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/200 (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 184379,
+            "unit": "ns/op",
+            "extra": "6625 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/200 (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 63912,
+            "unit": "B/op",
+            "extra": "6625 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Spaced/200 (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 3210,
+            "unit": "allocs/op",
+            "extra": "6625 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/200 (github.com/rm-hull/jasengo/parser_test)",
+            "value": 160045,
+            "unit": "ns/op\t   57272 B/op\t    2811 allocs/op",
+            "extra": "7226 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/200 (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 160045,
+            "unit": "ns/op",
+            "extra": "7226 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/200 (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 57272,
+            "unit": "B/op",
+            "extra": "7226 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkEvaluateExprWhitespaceScaling/Unspaced/200 (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 2811,
+            "unit": "allocs/op",
+            "extra": "7226 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseAttributes (github.com/rm-hull/jasengo/parser_test)",
+            "value": 9167,
+            "unit": "ns/op\t    5712 B/op\t     122 allocs/op",
+            "extra": "131256 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseAttributes (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 9167,
+            "unit": "ns/op",
+            "extra": "131256 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseAttributes (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 5712,
+            "unit": "B/op",
+            "extra": "131256 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseAttributes (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 122,
+            "unit": "allocs/op",
+            "extra": "131256 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseDates (github.com/rm-hull/jasengo/parser_test)",
+            "value": 4368,
+            "unit": "ns/op\t    3937 B/op\t      54 allocs/op",
+            "extra": "277777 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseDates (github.com/rm-hull/jasengo/parser_test) - ns/op",
+            "value": 4368,
+            "unit": "ns/op",
+            "extra": "277777 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseDates (github.com/rm-hull/jasengo/parser_test) - B/op",
+            "value": 3937,
+            "unit": "B/op",
+            "extra": "277777 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkParseDates (github.com/rm-hull/jasengo/parser_test) - allocs/op",
+            "value": 54,
+            "unit": "allocs/op",
+            "extra": "277777 times\n4 procs"
           }
         ]
       }
