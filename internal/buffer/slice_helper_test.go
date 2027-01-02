@@ -9,7 +9,7 @@ import (
 func TestSliceStringRingBuffer(t *testing.T) {
 	t.Run("Wraparound", func(t *testing.T) {
 		rb := NewRingBuffer[rune](4)
-		for _, r := range []rune("abé🦊z") {
+		for _, r := range "abé🦊z" {
 			rb.Write(r)
 		}
 
@@ -18,7 +18,7 @@ func TestSliceStringRingBuffer(t *testing.T) {
 
 	t.Run("BoundsAndEmptyRange", func(t *testing.T) {
 		rb := NewRingBuffer[rune](3)
-		for _, r := range []rune("abc") {
+		for _, r := range "abc" {
 			rb.Write(r)
 		}
 
@@ -30,7 +30,7 @@ func TestSliceStringRingBuffer(t *testing.T) {
 
 func TestSliceStringUnboundedBuffer(t *testing.T) {
 	ub := NewUnboundedBuffer[rune]()
-	for _, r := range []rune("Aé🦊") {
+	for _, r := range "Aé🦊" {
 		ub.Write(r)
 	}
 
