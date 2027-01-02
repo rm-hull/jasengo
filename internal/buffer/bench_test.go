@@ -56,6 +56,23 @@ func BenchmarkRingBufferSliceWrapAround(b *testing.B) {
 	}
 }
 
+// BenchmarkSliceStringRingBufferWrapAround benchmarks string slicing across
+// the ring buffer boundary.
+func BenchmarkSliceStringRingBufferWrapAround(b *testing.B) {
+	buf := NewRingBuffer[rune](4096)
+	for i := 0; i < 4096; i++ {
+		buf.Write('a')
+	}
+	for i := 0; i < 2048; i++ {
+		buf.Write('b')
+	}
+	from := buf.Base() + 1024
+	to := buf.Base() + 3072
+	for b.Loop() {
+		SliceStringRingBuffer(buf, from, to)
+	}
+}
+
 // BenchmarkUnboundedBufferWrite benchmarks unbounded buffer writes.
 func BenchmarkUnboundedBufferWrite(b *testing.B) {
 	buf := NewUnboundedBuffer[rune]()

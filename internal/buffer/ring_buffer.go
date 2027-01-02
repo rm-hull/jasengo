@@ -53,6 +53,18 @@ func (rb *RingBuffer[T]) Read(absIndex int) (T, bool) {
 
 // Slice returns a slice of elements from the ring buffer between the given absolute indices.
 func (rb *RingBuffer[T]) Slice(from, to int) []T {
+	first, second := rb.segments(from, to)
+	if first == nil {
+		return nil
+	}
+
+	result := make([]T, len(first)+len(second))
+	copy(result, first)
+	copy(result[len(first):], second)
+	return result
+}
+
+func (rb *RingBuffer[T]) segments(from, to int) ([]T, []T) {
 	// Convert absolute indices to logical indices relative to the buffer base.
 	logicalFrom := from - rb.base
 	logicalTo := to - rb.base
@@ -64,24 +76,18 @@ func (rb *RingBuffer[T]) Slice(from, to int) []T {
 		logicalTo = rb.size
 	}
 	if logicalFrom >= logicalTo {
-		return nil
+		return nil, nil
 	}
 
 	count := logicalTo - logicalFrom
-	result := make([]T, count)
 	physicalStart := (rb.tail + logicalFrom) % rb.capacity
 
 	// Check if the slice wraps around the buffer
 	if physicalStart+count <= rb.capacity {
-		// Single copy
-		copy(result, rb.buffer[physicalStart:physicalStart+count])
-	} else {
-		// Two copies needed for wrap-around
-		firstPartLen := rb.capacity - physicalStart
-		copy(result, rb.buffer[physicalStart:])
-		copy(result[firstPartLen:], rb.buffer[0:count-firstPartLen])
+		return rb.buffer[physicalStart : physicalStart+count], nil
 	}
-	return result
+	firstPartLen := rb.capacity - physicalStart
+	return rb.buffer[physicalStart:], rb.buffer[:count-firstPartLen]
 }
 
 // Length returns the number of valid elements currently in the ring buffer.

@@ -30,13 +30,6 @@ func (ub *UnboundedBuffer[T]) Read(absIndex int) (T, bool) {
 	return ub.buffer[absIndex], true
 }
 
-// Buffer returns the underlying slice of the unbounded buffer.
-// This allows callers to create strings directly from the buffer
-// without the intermediate []T allocation that Slice + string() incurs.
-func (ub *UnboundedBuffer[T]) Buffer() []T {
-	return ub.buffer
-}
-
 // Slice returns a copy of elements in the half-open range [from, to).
 func (ub *UnboundedBuffer[T]) Slice(from, to int) []T {
 

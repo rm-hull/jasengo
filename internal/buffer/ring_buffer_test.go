@@ -76,5 +76,6 @@ func TestRingBuffer(t *testing.T) {
 		// full slice (absolute indices)
 		s2 := rb.Slice(rb.Base()+0, rb.Base()+rb.Length())
 		assert.Equal(t, []int{3, 4, 5, 6}, s2)
+		assert.Nil(t, rb.Slice(rb.Base()+rb.Length(), rb.Base()+rb.Length()))
 	})
 }

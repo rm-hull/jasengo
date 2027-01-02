@@ -1,34 +1,24 @@
 package buffer
 
+import "strings"
+
 // SliceStringRingBuffer returns a string from a ring buffer of runes.
 func SliceStringRingBuffer(rb *RingBuffer[rune], from, to int) string {
-	logicalFrom := from - rb.base
-	logicalTo := to - rb.base
-
-	if logicalFrom < 0 {
-		logicalFrom = 0
-	}
-	if logicalTo > rb.size {
-		logicalTo = rb.size
-	}
-	if logicalFrom >= logicalTo {
+	first, second := rb.segments(from, to)
+	count := len(first) + len(second)
+	if count == 0 {
 		return ""
 	}
 
-	count := logicalTo - logicalFrom
-	physicalStart := (rb.tail + logicalFrom) % rb.capacity
-
-	// If the slice does not wrap around
-	if physicalStart+count <= rb.capacity {
-		return string(rb.buffer[physicalStart : physicalStart+count])
+	var sb strings.Builder
+	sb.Grow(count)
+	for _, r := range first {
+		sb.WriteRune(r)
 	}
-
-	// Two parts for wrap-around
-	result := make([]rune, count)
-	firstPartLen := rb.capacity - physicalStart
-	copy(result, rb.buffer[physicalStart:])
-	copy(result[firstPartLen:], rb.buffer[0:count-firstPartLen])
-	return string(result)
+	for _, r := range second {
+		sb.WriteRune(r)
+	}
+	return sb.String()
 }
 
 // SliceStringUnboundedBuffer returns a string from an unbounded buffer of runes.
