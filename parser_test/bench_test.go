@@ -1,6 +1,7 @@
 package parser
 
 import (
+	"fmt"
 	"strings"
 	"testing"
 
@@ -42,6 +43,28 @@ func BenchmarkEvaluateExprComplex(b *testing.B) {
 	input := "1 + 2 - 3 * 4 / 2 + 5 * 6 - 7"
 	for b.Loop() {
 		_, _, _ = parser.Run(expr, input)
+	}
+}
+
+// BenchmarkEvaluateExprWhitespaceScaling compares spaced and unspaced
+// expressions at sizes from the upstream whitespace performance report.
+func BenchmarkEvaluateExprWhitespaceScaling(b *testing.B) {
+	for _, terms := range []int{16, 50, 200} {
+		for _, tc := range []struct {
+			name     string
+			operator string
+		}{{"Spaced", " + "}, {"Unspaced", "+"}} {
+			b.Run(fmt.Sprintf("%s/%d", tc.name, terms), func(b *testing.B) {
+				input := strings.Repeat("1"+tc.operator, terms-1) + "1"
+				value, _, err := parser.Run(expr, input)
+				if err != nil || value != terms {
+					b.Fatalf("parse %d-term expression: value=%d, err=%v", terms, value, err)
+				}
+				for b.Loop() {
+					_, _, _ = parser.Run(expr, input)
+				}
+			})
+		}
 	}
 }
 
